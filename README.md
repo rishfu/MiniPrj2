@@ -26,7 +26,7 @@ Open `01_audit_classical.ipynb` in Colab (File > Open notebook > GitHub, paste t
 Runtime > Run all. The first cell clones the repo and installs MLflow.
 
 `02_llm_router.ipynb` needs an API key. Add it in Colab's Secrets panel (key icon) as `GROQ_API_KEY`
-(or `GOOGLE_API_KEY` / `OPENROUTER_API_KEY`) and turn on Notebook access. Provider and model are set in its config cell.
+(or `GOOGLE_API_KEY` if you switch to Gemini) and turn on Notebook access. Provider and model are set in its config cell.
 If `results/c3_llm_eval40_v1.csv` exists, the notebook reuses it and makes no LLM calls.
 
 ### On a laptop
