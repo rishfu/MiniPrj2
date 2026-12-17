@@ -8,6 +8,9 @@ TF-IDF + logistic regression router with an LLM router.
 | Path | What it holds |
 |---|---|
 | `01_audit_classical.ipynb` | C1 data audit and split, C2 classical router logged to MLflow |
+| `02_llm_router.ipynb` | C3 LLM router on the eval-40, C4 comparison table |
+| `results/` | Saved LLM answers (re-running reads these instead of calling the LLM) |
+| `logs/llm_calls.csv` | Every LLM call made, retries included |
 | `data/halden_sample.csv` | 20,000 complaints for training and testing the classical router |
 | `data/eval_pool.csv` | 480-complaint pool the eval-40 is drawn from |
 | `data/eval40.csv` | My personal eval-40 (5 complaints per desk) |
@@ -22,12 +25,18 @@ TF-IDF + logistic regression router with an LLM router.
 Open `01_audit_classical.ipynb` in Colab (File > Open notebook > GitHub, paste this repo's URL) and choose
 Runtime > Run all. The first cell clones the repo and installs MLflow.
 
+`02_llm_router.ipynb` needs an API key. Add it in Colab's Secrets panel (key icon) as `GROQ_API_KEY`
+(or `GOOGLE_API_KEY` / `OPENROUTER_API_KEY`) and turn on Notebook access. Provider and model are set in its config cell.
+If `results/c3_llm_eval40_v1.csv` exists, the notebook reuses it and makes no LLM calls.
+
 ### On a laptop
 ```bash
 git clone https://github.com/rishfu/MiniPrj2.git
 cd MiniPrj2
 pip install -r requirements.txt jupyter
+export GROQ_API_KEY=...   # only needed if the saved LLM answers are missing
 jupyter nbconvert --to notebook --execute --inplace 01_audit_classical.ipynb
+jupyter nbconvert --to notebook --execute --inplace 02_llm_router.ipynb
 ```
 
 ### Rebuild the eval-40
