@@ -1,5 +1,7 @@
 # Halden Credit: routing complaints to the right desk
 
+**Repository:** https://github.com/rishfu/MiniPrj2 (`main` branch) · **Tiers:** C, B and A
+
 ## Situation
 Halden's coordinator sends every free-text complaint to one of eight desks. A misrouted complaint waits in a re-route queue while the customer's response clock runs. I tested a classical router against an LLM router, and what happens when a complaint is written to manipulate the router. The data is 20,000 real, public CFPB complaints. 60.4% are Credit reporting and the smallest desk, Other lending, has 1.5%.
 

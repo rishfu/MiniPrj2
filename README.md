@@ -3,6 +3,12 @@
 Routes free-text customer complaints (real, public CFPB complaints) to one of eight desks, comparing a classical
 TF-IDF + logistic regression router with an LLM router.
 
+## Submission
+- **Repository:** https://github.com/rishfu/MiniPrj2 (final work on the `main` branch)
+- **Eval-40 key:** submitted separately with this assignment (not stored in the repo, because it is public)
+- **Tiers completed:** C (C1 to C6), B (B1 to B3) and A (A1 to A3)
+- **LLM calls:** 107 logged in `logs/llm_calls.csv`, plus 1 failed call before logging began (Tier A cap: 150)
+
 ## Repo layout
 
 | Path | What it holds |
@@ -44,7 +50,7 @@ jupyter nbconvert --to notebook --execute --inplace 02_llm_router.ipynb
 ```
 
 ### Rebuild the eval-40
-`data/eval40.csv` is already in the repo. To draw it again (the key has been sent to the TA, because this repo is public):
+`data/eval40.csv` is already in the repo. To draw it again (the key is submitted separately):
 ```bash
 python3 scripts/make_eval40.py data/eval_pool.csv "<key>" data/eval40.csv
 ```
