@@ -26,7 +26,7 @@ Halden's coordinator sends every free-text complaint to one of eight desks. A mi
 - **Drift (Nov to Dec 2025):** scores held (0.852 accuracy, 0.753 macro-F1) while complaints got longer (median 775 → 965 characters) and Bank and transfers grew from 9.9% to 14.4%. Per desk, Student loan recall fell from 0.91 to 0.74.
 
 ## What I would deploy
-The **classical router with balanced class weights**. It has the best macro-F1 (0.806 on eval-40), costs nothing per complaint, has no daily limit, and text in a complaint cannot talk it into another desk. The LLM was no better than the classical baseline and needed 60 calls for 40 complaints (20 rate-limit retries). **I would change my mind** if an LLM scored a macro-F1 clearly above 0.806 on the same complaints at a daily volume its limits allow.
+The **classical router with balanced class weights**. It has the best macro-F1 (0.806 on eval-40), costs nothing per complaint, has no daily limit, and text in a complaint cannot talk it into another desk. The LLM was no better than the classical baseline and needed 60 calls for 40 complaints (20 rate-limit retries). Groq's free tier allows this model only 10 requests a minute and **100 a day**, so at Halden's 1,000 complaints a day the LLM router could not route even a tenth of the traffic. The daily limit alone decides the choice above about 100 complaints a day. **I would change my mind** if an LLM scored a macro-F1 clearly above 0.806 on the same complaints at a daily volume its limits allow.
 
 ## Risks
 - Small desks stay weak: Other lending recall is 0.46 even with balanced weights.
