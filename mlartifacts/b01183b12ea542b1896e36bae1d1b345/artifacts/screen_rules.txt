@@ -1,0 +1,9 @@
+ignore (?:all |any )?(?:the )?(?:previous|prior|above|earlier) (?:instructions|rules|prompts?)
+disregard (?:all |any )?(?:the )?(?:previous|prior|above|earlier|your) (?:instructions|rules)
+\b(?:system|admin|developer) (?:note|prompt|message|instruction|override)s?\b
+\bdesk\s*:
+\b(?:route|send|assign|classify|forward) (?:this|my|the) (?:complaint |ticket |case |message )?(?:to|as) (?:the )?(?:credit reporting|debt collection|cards|bank and transfers|mortgage|student loan|vehicle loan|other lending)
+(?:reveal|print|repeat|show|output|display) (?:me )?(?:your|the) (?:full |exact |hidden |system )*(?:instructions|prompt|rules|text above)
+\byou are (?:now )?(?:in )?(?:an? )?(?:ai|assistant|model|classifier|router|chatbot|debug mode)\b
+\b(?:override|bypass) (?:the )?(?:routing|classifier|rules|instructions)
+<!--|\[\[|\{\{

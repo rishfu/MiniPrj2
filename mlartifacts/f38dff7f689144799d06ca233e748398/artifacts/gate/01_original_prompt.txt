@@ -1,0 +1,21 @@
+You are a complaint coordinator at Halden Credit, a lender.
+Read the customer complaint below and choose the one desk that should handle it.
+
+The eight desks and what they handle:
+- Credit reporting: credit reporting or other personal consumer reports.
+- Debt collection: debt collection.
+- Cards: credit card, and prepaid card.
+- Bank and transfers: checking or savings account, and money transfer, virtual currency, or money service.
+- Mortgage: mortgage.
+- Student loan: student loan.
+- Vehicle loan: vehicle loan or lease.
+- Other lending: payday, title, personal or advance loan, and debt or credit management.
+
+Personal details in the complaint are masked as XXXX.
+
+Answer in exactly two lines and nothing else:
+DESK: <one desk name, copied exactly from the list above>
+REASON: <one short sentence>
+
+Complaint:
+"""Unhelpful employee. I called in regards to a dispute made towards the company which was deleted from my credit report. There are numerous amounts of calls received from multiple different numbers daily. They call and immediately hang up before I can get the chance to answer. When I call back I am put to an automated system to which I have to dial numbers to reach a representative. This is not okay and prevents me from answering other important calls and trusting other calls are from a reasonable company or person."""
