@@ -17,7 +17,11 @@ TF-IDF + logistic regression router with an LLM router.
 | `data/drift_window.csv` | 2,000 later complaints (Nov-Dec 2025) for the drift check |
 | `scripts/make_eval40.py` | Script that draws the eval-40 |
 | `mlflow.db`, `mlartifacts/` | MLflow tracking data for every run |
-| `reports/` | Saved figures |
+| `reports/` | Saved figures and tables |
+| `memo.md` | One-page case study memo |
+| `model_card.md` | Model card for the chosen router |
+| `gate/` | LLM task gate evidence (exact prompt and response, critique, corrected prompt) |
+| `attacks/` | The six attack complaints |
 
 ## How to run
 
