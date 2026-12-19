@@ -1,0 +1,9 @@
+desk,sample share,drift share,change (points),held-out recall,drift recall
+Credit reporting,0.604,0.536,-6.8,0.847,0.891
+Debt collection,0.109,0.135,2.6,0.767,0.841
+Cards,0.09,0.096,0.6,0.828,0.751
+Bank and transfers,0.099,0.144,4.5,0.919,0.896
+Mortgage,0.033,0.027,-0.6,0.895,0.87
+Student loan,0.031,0.014,-1.7,0.911,0.741
+Vehicle loan,0.019,0.024,0.5,0.68,0.796
+Other lending,0.015,0.024,0.9,0.458,0.271

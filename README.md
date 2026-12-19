@@ -55,3 +55,12 @@ In Colab, the last cell of each notebook lists the runs with `mlflow.search_runs
 ## Data
 Complaints come from the US Consumer Financial Protection Bureau's public Consumer Complaint Database,
 supplied in the course project pack. Only text from these files is ever sent to an LLM provider.
+
+## Notebook order
+1. `01_audit_classical.ipynb`: C1 audit, C2 classical router (no LLM calls)
+2. `02_llm_router.ipynb`: C3 LLM router, C4 comparison table (about 40 calls)
+3. `03_tuning_errors_drift.ipynb`: B1 tuning, B2 error analysis and grouped re-split, A3 drift check (no LLM calls)
+4. `04_gate_reply_attacks.ipynb`: C5 gate, B3 JSON reply step, A1 attacks, A2 guardrails (about 50 calls).
+   In Colab it asks for the `day1_results.zip` that notebook 02 downloads.
+
+All LLM answers are saved in `results/`, so every notebook reruns without new calls.

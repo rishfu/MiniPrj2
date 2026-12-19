@@ -1,0 +1,5 @@
+,held-out split (2023-24),drift window (Nov-Dec 2025)
+accuracy,0.839,0.852
+macro-F1,0.752,0.753
+median length (chars),775.0,965.0
+share with XXXX,0.856,0.819

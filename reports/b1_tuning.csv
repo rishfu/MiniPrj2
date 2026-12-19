@@ -1,0 +1,6 @@
+run,change,accuracy,macro_f1,misroutes_per_1000
+B1_balanced_weights,{'class_weight': 'balanced'},0.839,0.752,161.5
+B1_C_4,{'C': 4.0},0.87,0.738,130.25
+B1_unigrams_only,"{'ngram_range': (1, 1)}",0.864,0.728,136.5
+C2_baseline,none,0.859,0.68,141.5
+B1_C_0.25,{'C': 0.25},0.8,0.5,199.75
