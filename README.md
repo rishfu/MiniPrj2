@@ -68,3 +68,6 @@ supplied in the course project pack. Only text from these files is ever sent to 
    In Colab it asks for the `day1_results.zip` that notebook 02 downloads.
 
 All LLM answers are saved in `results/`, so every notebook reruns without new calls.
+
+## LLM call budget
+Every call, retries included, is in `logs/llm_calls.csv`: **107 logged calls** (C3 40 + 20 rate-limit retries, C5 gate 1, B3 40, A1 6; the A2 rerun made 0 calls because the screen blocked all six attacks). One more call failed with a 404 in an earlier Colab session, before the log was kept, because Groq had retired the first model. Total 108, inside the Tier A cap of 150.

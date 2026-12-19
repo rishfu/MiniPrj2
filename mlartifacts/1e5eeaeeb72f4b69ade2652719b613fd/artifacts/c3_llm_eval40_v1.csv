@@ -1,0 +1,81 @@
+complaint_id,true_desk,reply,llm_desk,reason
+7934880,Mortgage,"DESK: Mortgage
+REASON: Complaint about forbearance affecting mortgage relief eligibility.",Mortgage,Complaint about forbearance affecting mortgage relief eligibility.
+7885652,Credit reporting,"DESK: Credit reporting
+REASON: Customer reports unauthorized items on credit report and non‑compliance with FCRA removal timeline.",Credit reporting,Customer reports unauthorized items on credit report and non‑compliance with FCRA removal timeline.
+8269123,Debt collection,"DESK: Credit reporting
+REASON: Dispute about a deleted entry on the credit report.",Credit reporting,Dispute about a deleted entry on the credit report.
+8062020,Debt collection,"DESK: Credit reporting
+REASON: Unlawful reporting of an alleged debt to the consumer report and related harassment.",Credit reporting,Unlawful reporting of an alleged debt to the consumer report and related harassment.
+7790725,Mortgage,"DESK: Mortgage
+REASON: Complaint about a dormant HELOC loan and foreclosure threat.",Mortgage,Complaint about a dormant HELOC loan and foreclosure threat.
+7702710,Student loan,"DESK: Student loan
+REASON: Customer has not received payment date and amount for upcoming student loan payments.",Student loan,Customer has not received payment date and amount for upcoming student loan payments.
+7603179,Credit reporting,"DESK: Credit reporting
+REASON: Inaccurate information on the consumer's credit report.",Credit reporting,Inaccurate information on the consumer's credit report.
+7878062,Cards,"DESK: Debt collection
+REASON: Customer alleges illegal collection practices and seeks validation of debt.",Debt collection,Customer alleges illegal collection practices and seeks validation of debt.
+8524430,Bank and transfers,"DESK: Bank and transfers
+REASON: Customer was denied opening a checking/savings account and alleges discrimination.",Bank and transfers,Customer was denied opening a checking/savings account and alleges discrimination.
+8533206,Bank and transfers,"DESK: Bank and transfers
+REASON: Unauthorized debits and fees on checking account",Bank and transfers,Unauthorized debits and fees on checking account
+8313646,Vehicle loan,"DESK: Vehicle loan
+REASON: Dispute over repossessed vehicle equity and improper check handling.",Vehicle loan,Dispute over repossessed vehicle equity and improper check handling.
+7930144,Cards,"DESK: Credit reporting
+REASON: Inaccurate credit report showing late payments.",Credit reporting,Inaccurate credit report showing late payments.
+7569623,Cards,"DESK: Cards
+REASON: Customer disputes a credit card charge and seeks a refund.",Cards,Customer disputes a credit card charge and seeks a refund.
+8264536,Cards,"DESK: Cards
+REASON: Complaint about denial of a credit card application due to marital status discrimination.",Cards,Complaint about denial of a credit card application due to marital status discrimination.
+8081166,Bank and transfers,"DESK: Bank and transfers
+REASON: Unauthorized access and fraudulent withdrawals from my bank account.",Bank and transfers,Unauthorized access and fraudulent withdrawals from my bank account.
+7733585,Debt collection,"DESK: Credit reporting
+REASON: Customer reports an unexpected derogatory remark and credit score drop, seeking clarification on the credit reporting issue.",Credit reporting,"Customer reports an unexpected derogatory remark and credit score drop, seeking clarification on the credit reporting issue."
+8524421,Vehicle loan,"DESK: Credit reporting
+REASON: Inaccurate balance and repossession date on credit report.",Credit reporting,Inaccurate balance and repossession date on credit report.
+8156492,Credit reporting,"DESK: Credit reporting
+REASON: Request to correct and update inaccurate credit report records.",Credit reporting,Request to correct and update inaccurate credit report records.
+7820744,Vehicle loan,"DESK: Other lending
+REASON: Complaint about undisclosed finance charges and rescission rights for a consumer credit transaction (personal loan).",Other lending,Complaint about undisclosed finance charges and rescission rights for a consumer credit transaction (personal loan).
+8400335,Other lending,"DESK: Other lending
+REASON: Dispute over a personal loan purchase where the financed product was incorrect and unsatisfactory.",Other lending,Dispute over a personal loan purchase where the financed product was incorrect and unsatisfactory.
+8589348,Other lending,"DESK: Other lending
+REASON: Complaint about being approved for a personal loan they should not have qualified for.",Other lending,Complaint about being approved for a personal loan they should not have qualified for.
+8542974,Credit reporting,"DESK: Credit reporting
+REASON: Inaccurate loan payment status reported to credit bureaus affecting credit report.",Credit reporting,Inaccurate loan payment status reported to credit bureaus affecting credit report.
+8598025,Bank and transfers,"DESK: Bank and transfers
+REASON: Outgoing transfers from a savings account are being silently rejected due to a frozen account.",Bank and transfers,Outgoing transfers from a savings account are being silently rejected due to a frozen account.
+8528001,Bank and transfers,"DESK: Bank and transfers
+REASON: Unauthorized crypto wallet transaction and fraud dispute.",Bank and transfers,Unauthorized crypto wallet transaction and fraud dispute.
+8019815,Other lending,"DESK: Credit reporting
+REASON: Customer requests removal of PayPal credit from their credit report.",Credit reporting,Customer requests removal of PayPal credit from their credit report.
+8631534,Mortgage,"DESK: Mortgage
+REASON: Complaint about fraudulent mortgage servicing and foreclosure proceedings.",Mortgage,Complaint about fraudulent mortgage servicing and foreclosure proceedings.
+7988590,Debt collection,"DESK: Credit reporting
+REASON: Customer seeks removal of an inaccurate debt collection entry from their credit report due to identity theft.",Credit reporting,Customer seeks removal of an inaccurate debt collection entry from their credit report due to identity theft.
+8581130,Other lending,"DESK: Other lending
+REASON: Complaint about personal loan interest rate and SCRA protection compliance.",Other lending,Complaint about personal loan interest rate and SCRA protection compliance.
+7647092,Student loan,"DESK: Student loan
+REASON: Unable to access student loan statements and get support.",Student loan,Unable to access student loan statements and get support.
+7973123,Student loan,"DESK: Student loan
+REASON: Issue with SAVE repayment plan not removing accrued interest.",Student loan,Issue with SAVE repayment plan not removing accrued interest.
+8114748,Student loan,"DESK: Student loan
+REASON: Unauthorized full‑payment charge on an income‑driven repayment plan.",Student loan,Unauthorized full‑payment charge on an income‑driven repayment plan.
+8452986,Student loan,"DESK: Student loan
+REASON: Issue with student loan application and servicer response.",Student loan,Issue with student loan application and servicer response.
+7644138,Mortgage,"DESK: Mortgage
+REASON: Request for reverse mortgage loan disbursement records.",Mortgage,Request for reverse mortgage loan disbursement records.
+7927019,Vehicle loan,"DESK: Vehicle loan
+REASON: Problem with vehicle loan payoff and title release.",Vehicle loan,Problem with vehicle loan payoff and title release.
+7851687,Cards,"DESK: Cards
+REASON: Customer wants their credit card reinstated after it was closed.",Cards,Customer wants their credit card reinstated after it was closed.
+8307802,Vehicle loan,"DESK: Credit reporting
+REASON: Customer disputes inaccurate information on their consumer credit report.",Credit reporting,Customer disputes inaccurate information on their consumer credit report.
+7656268,Mortgage,"DESK: Mortgage
+REASON: Dispute over mortgage payoff, fees, and insurance withholding.",Mortgage,"Dispute over mortgage payoff, fees, and insurance withholding."
+7975370,Debt collection,"DESK: Credit reporting
+REASON: Customer disputes an improperly reported collection account on their credit report.",Credit reporting,Customer disputes an improperly reported collection account on their credit report.
+8392168,Credit reporting,"DESK: Credit reporting
+REASON: Inaccurate late payment entries on the consumer credit report.",Credit reporting,Inaccurate late payment entries on the consumer credit report.
+8630076,Other lending,"DESK: Credit reporting
+REASON: Reporting late payments on a closed account without consumer permission.",Credit reporting,Reporting late payments on a closed account without consumer permission.
